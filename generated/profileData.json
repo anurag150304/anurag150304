@@ -454,12 +454,20 @@
     "avatarUrl": "https://avatars.githubusercontent.com/u/112794726?v=4",
     "followers": 1,
     "following": 2,
-    "publicRepos": 27,
+    "publicRepos": 28,
     "totalStars": 0,
     "totalForks": 0,
     "bio": "Aspiring SWE | Proficient in Full-Stack Development | Exploring AI ML | Fast Learner",
     "location": "Delhi",
     "recentRepos": [
+      {
+        "name": "VIT-GPT_Image_Caption_Classification",
+        "description": "No description provided.",
+        "url": "https://github.com/anurag150304/VIT-GPT_Image_Caption_Classification",
+        "language": "Python",
+        "stars": 0,
+        "forks": 0
+      },
       {
         "name": "anurag150304",
         "description": "No description provided.",
@@ -483,23 +491,11 @@
         "language": "TypeScript",
         "stars": 0,
         "forks": 0
-      },
-      {
-        "name": "Trello",
-        "description": "No description provided.",
-        "url": "https://github.com/anurag150304/Trello",
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0
       }
     ]
   },
   "activity": [
-    "🚀 Architected real-time Inventory Stock Management System with WebSockets & Optimistic Concurrency Control",
-    "⚡ Scaled enterprise platforms (HRMS & CRM) supporting 100+ active users",
-    "📦 Published reusable TypeScript utility modules & Prisma database migrations",
-    "⚙️ Configured Docker containers & CI/CD workflows for automated deployments",
-    "📚 Deepening knowledge in Distributed Systems, Redis Pub/Sub & Microservices Architecture"
+    "🚀 Created branch in [anurag150304/VIT-GPT_Image_Caption_Classification](https://github.com/anurag150304/VIT-GPT_Image_Caption_Classification)"
   ],
   "blog": [
     {
@@ -522,8 +518,8 @@
     }
   ],
   "quote": {
-    "quote": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
-    "author": "Martin Fowler"
+    "quote": "Make it work, make it right, make it fast.",
+    "author": "Kent Beck"
   },
   "coding": {
     "totalHours": "38 hrs 45 mins (This Week)",
@@ -551,6 +547,6 @@
       }
     ]
   },
-  "lastUpdated": "Tue, 01 Dec 2026 14:09:35 GMT",
+  "lastUpdated": "Wed, 02 Dec 2026 19:59:11 GMT",
   "generatedYear": 2026
 }
