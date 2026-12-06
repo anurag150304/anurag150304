@@ -461,18 +461,18 @@
     "location": "Delhi",
     "recentRepos": [
       {
-        "name": "Mini_GPT-2",
-        "description": "No description provided.",
-        "url": "https://github.com/anurag150304/Mini_GPT-2",
-        "language": "JavaScript",
-        "stars": 0,
-        "forks": 0
-      },
-      {
         "name": "VIT-GPT_Image_Caption_Classification",
         "description": "No description provided.",
         "url": "https://github.com/anurag150304/VIT-GPT_Image_Caption_Classification",
         "language": "Python",
+        "stars": 0,
+        "forks": 0
+      },
+      {
+        "name": "Mini_GPT-2",
+        "description": "No description provided.",
+        "url": "https://github.com/anurag150304/Mini_GPT-2",
+        "language": "JavaScript",
         "stars": 0,
         "forks": 0
       },
@@ -518,8 +518,8 @@
     }
   ],
   "quote": {
-    "quote": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
-    "author": "Martin Fowler"
+    "quote": "Simplicity is prerequisite for reliability.",
+    "author": "Edsger W. Dijkstra"
   },
   "coding": {
     "totalHours": "38 hrs 45 mins (This Week)",
@@ -547,6 +547,6 @@
       }
     ]
   },
-  "lastUpdated": "Sat, 05 Dec 2026 05:56:00 GMT",
+  "lastUpdated": "Sun, 06 Dec 2026 05:43:29 GMT",
   "generatedYear": 2026
 }
