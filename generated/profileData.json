@@ -518,8 +518,8 @@
     }
   ],
   "quote": {
-    "quote": "Simplicity is prerequisite for reliability.",
-    "author": "Edsger W. Dijkstra"
+    "quote": "First, solve the problem. Then, write the code.",
+    "author": "John Johnson"
   },
   "coding": {
     "totalHours": "38 hrs 45 mins (This Week)",
@@ -547,6 +547,6 @@
       }
     ]
   },
-  "lastUpdated": "Sun, 06 Dec 2026 05:43:29 GMT",
+  "lastUpdated": "Mon, 07 Dec 2026 06:05:26 GMT",
   "generatedYear": 2026
 }
