@@ -461,18 +461,18 @@
     "location": "Delhi",
     "recentRepos": [
       {
-        "name": "VIT-GPT_Image_Caption_Classification",
+        "name": "Mini_GPT-2",
         "description": "No description provided.",
-        "url": "https://github.com/anurag150304/VIT-GPT_Image_Caption_Classification",
-        "language": "Python",
+        "url": "https://github.com/anurag150304/Mini_GPT-2",
+        "language": "Jupyter Notebook",
         "stars": 0,
         "forks": 0
       },
       {
-        "name": "Mini_GPT-2",
+        "name": "VIT-GPT_Image_Caption_Classification",
         "description": "No description provided.",
-        "url": "https://github.com/anurag150304/Mini_GPT-2",
-        "language": "JavaScript",
+        "url": "https://github.com/anurag150304/VIT-GPT_Image_Caption_Classification",
+        "language": "Python",
         "stars": 0,
         "forks": 0
       },
@@ -495,6 +495,8 @@
     ]
   },
   "activity": [
+    "🔨 Pushed to [anurag150304/Mini_GPT-2](https://github.com/anurag150304/Mini_GPT-2): *\"Updated codebase\"*",
+    "🚀 Created branch in [anurag150304/Mini_GPT-2](https://github.com/anurag150304/Mini_GPT-2)",
     "🚀 Created branch in [anurag150304/VIT-GPT_Image_Caption_Classification](https://github.com/anurag150304/VIT-GPT_Image_Caption_Classification)"
   ],
   "blog": [
@@ -518,8 +520,8 @@
     }
   ],
   "quote": {
-    "quote": "First, solve the problem. Then, write the code.",
-    "author": "John Johnson"
+    "quote": "Simplicity is prerequisite for reliability.",
+    "author": "Edsger W. Dijkstra"
   },
   "coding": {
     "totalHours": "38 hrs 45 mins (This Week)",
@@ -547,6 +549,6 @@
       }
     ]
   },
-  "lastUpdated": "Mon, 07 Dec 2026 06:05:26 GMT",
+  "lastUpdated": "Tue, 08 Dec 2026 09:44:22 GMT",
   "generatedYear": 2026
 }
