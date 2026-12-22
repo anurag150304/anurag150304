@@ -454,12 +454,20 @@
     "avatarUrl": "https://avatars.githubusercontent.com/u/112794726?v=4",
     "followers": 1,
     "following": 2,
-    "publicRepos": 29,
+    "publicRepos": 30,
     "totalStars": 0,
     "totalForks": 0,
     "bio": "Aspiring SWE | Proficient in Full-Stack Development | Exploring AI ML | Fast Learner",
     "location": "Delhi",
     "recentRepos": [
+      {
+        "name": "ORVEX_a_coding-agent-harness-orchestrator",
+        "description": "No description provided.",
+        "url": "https://github.com/anurag150304/ORVEX_a_coding-agent-harness-orchestrator",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0
+      },
       {
         "name": "Mini_GPT-2",
         "description": "No description provided.",
@@ -481,14 +489,6 @@
         "description": "No description provided.",
         "url": "https://github.com/anurag150304/anurag150304",
         "language": "JavaScript",
-        "stars": 0,
-        "forks": 0
-      },
-      {
-        "name": "pi",
-        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-        "url": "https://github.com/anurag150304/pi",
-        "language": "TypeScript",
         "stars": 0,
         "forks": 0
       }
@@ -522,8 +522,8 @@
     }
   ],
   "quote": {
-    "quote": "Make it work, make it right, make it fast.",
-    "author": "Kent Beck"
+    "quote": "First, solve the problem. Then, write the code.",
+    "author": "John Johnson"
   },
   "coding": {
     "totalHours": "38 hrs 45 mins (This Week)",
@@ -551,6 +551,6 @@
       }
     ]
   },
-  "lastUpdated": "Mon, 21 Dec 2026 03:53:19 GMT",
+  "lastUpdated": "Tue, 22 Dec 2026 05:28:54 GMT",
   "generatedYear": 2026
 }
