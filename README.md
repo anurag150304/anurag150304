@@ -141,17 +141,3 @@ I am always open to discussing full-stack opportunities, scalable system design,
 </p>
 
 ---
-
-<div align="center">
-
-*⚡ Automatically generated with ❤️ using [Node.js](https://nodejs.org), [Mustache](https://mustache.github.io/), and [GitHub Actions](https://github.com/features/actions).*
-
-<br/>
-
-`Last updated: Wed, 23 Dec 2026 17:03:04 GMT`
-
-<br/>
-
-© 2026 Anurag (anurag150304). All rights reserved.
-
-</div>
