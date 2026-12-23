@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there, I'm Anurag 👋
-### Full-Stack Engineer | Building full-stack apps with Next.js or MERN with TS | Diving deep into AI/ML
+### Full-Stack AI Engineer | Building full-stack apps with Next.js or MERN with TS | Diving deep into AI/ML
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=850&height=50&lines=Full-Stack+Developer+(Next.js+%7C+MERN+%7C+TypeScript);Building+Scalable+Backend+%26+Real-Time+Systems;Exploring+Machine+Learning+%26+Deep+Learning;Building+AI-Powered+Applications;Open+Source+Learner+%E2%80%A2+Always+Building)](https://git.io/typing-svg)
 
@@ -37,11 +37,6 @@ Full-Stack Engineer specializing in Next.js, MERN with TypeScript, passionate ab
 
 | Topic / Focus Area | Progress | Status | Details |
 | :--- | :---: | :---: | :--- |
-| **Machine Learning & Deep Learning** | `In Progress` | `Currently Learning` | Building strong foundations in Machine Learning, Deep Learning, optimization techniques, and practical model development with Python. |
-| **Generative AI, RAG & Agentic AI** | `In Progress` | `Actively Exploring` | Developing AI-powered applications using LLMs, Retrieval-Augmented Generation (RAG), context engineering, prompt engineering, and autonomous AI agents. |
-| **Distributed Systems & Scalable Backend Architecture** | `Ongoing` | `Continuously Improving` | Deepening expertise in event-driven systems, caching, asynchronous communication, real-time architectures, and designing scalable backend services. |
-| **Cloud Native, DevOps & Infrastructure** | `Planned` | `Next Focus` | Learning Kubernetes, container orchestration, cloud infrastructure, CI/CD pipelines, observability, and production-grade deployments. |
-| **System Design & Software Architecture** | `Continuous` | `Ongoing` | Strengthening knowledge of high-level design, low-level design, design patterns, Clean Architecture, SOLID principles, and scalable software engineering practices. |
 
 ---
 
@@ -160,7 +155,7 @@ I am always open to discussing full-stack opportunities, scalable system design,
 
 <br/>
 
-`Last updated: Wed, 23 Dec 2026 04:43:17 GMT`
+`Last updated: Wed, 23 Dec 2026 16:54:50 GMT`
 
 <br/>
 

@@ -11,21 +11,15 @@ const DATA_DIR = path.join(__dirname, '..', 'data');
  * @returns {object} Merged data dictionary
  */
 export function mergeData() {
-  const profile = readJsonFile(path.join(DATA_DIR, 'profile.json')) || {};
-  const projects = readJsonFile(path.join(DATA_DIR, 'projects.json')) || [];
-  const social = readJsonFile(path.join(DATA_DIR, 'social.json')) || {};
-  const skills = readJsonFile(path.join(DATA_DIR, 'skills.json')) || {};
-  const learning = readJsonFile(path.join(DATA_DIR, 'learning.json')) || {};
   const experience = readJsonFile(path.join(DATA_DIR, 'experience.json')) || [];
-  const funfacts = readJsonFile(path.join(DATA_DIR, 'funfacts.json')) || {};
+  const profile = readJsonFile(path.join(DATA_DIR, 'profile.json')) || {};
+  const skills = readJsonFile(path.join(DATA_DIR, 'skills.json')) || {};
+  const social = readJsonFile(path.join(DATA_DIR, 'social.json')) || {};
 
   return {
-    profile,
-    projects,
-    social,
-    skills,
-    learning,
     experience,
-    funfacts
+    profile,
+    skills,
+    social,
   };
 }

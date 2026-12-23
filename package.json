@@ -1,7 +1,7 @@
 {
-  "name": "anurag150304-profile-generator",
+  "name": "my_profile",
   "version": "1.0.0",
-  "description": "Dynamic GitHub Profile README Generator powered by Node.js, Mustache, and GitHub Actions",
+  "description": "",
   "type": "module",
   "main": "scripts/generate.js",
   "scripts": {

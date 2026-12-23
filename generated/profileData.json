@@ -1,8 +1,46 @@
 {
+  "experience": [
+    {
+      "company": "Candid Optronix Pvt Ltd",
+      "role": "Full-Stack Developer",
+      "period": "JAN 2025 - FEB 2026",
+      "location": "India",
+      "type": "Full-time",
+      "summary": "Engineered enterprise-grade platforms and high-throughput real-time inventory systems.",
+      "highlights": [
+        "Built and owned 3 internal enterprise platforms (HRMS, Marketing CRM, Sales CRM) using JavaScript, React.js, Google Apps Script, and PostgreSQL, supporting 20+ active internal users across multiple teams.",
+        "Designed end-to-end, real-time data workflows that automated cross-department operations, reducing manual reporting effort by 60% and improving data consistency across systems.",
+        "Architected and built a production-grade Inventory Stock Management system using JavaScript, React.js, WebSockets, Google Apps Script, and PostgreSQL, enabling real-time inventory tracking, multi-branch transfers, quantity reconciliation, and full transaction traceability.",
+        "Solved high-impact system challenges including concurrency control, optimistic versioning, inventory hierarchies, and cutting stock reconciliation errors by 90% and improving stock computation performance."
+      ],
+      "metrics": [
+        {
+          "label": "Active Internal Users",
+          "value": "20+"
+        },
+        {
+          "label": "Reporting Effort Saved",
+          "value": "60%"
+        },
+        {
+          "label": "Stock Reconciliation Error Reduction",
+          "value": "70%"
+        }
+      ],
+      "techStack": [
+        "JavaScript",
+        "React.js",
+        "WebSockets",
+        "PostgreSQL",
+        "Node.js",
+        "Google Apps Script"
+      ]
+    }
+  ],
   "profile": {
     "name": "Anurag",
     "username": "anurag150304",
-    "role": "Full-Stack Engineer",
+    "role": "Full-Stack AI Engineer",
     "tagline": "Building full-stack apps with Next.js or MERN with TS | Diving deep into AI/ML",
     "location": "India",
     "status": "🚀 Open to exciting Full-Stack & AI/ML opportunities",
@@ -15,87 +53,6 @@
       "🔄 Experienced in real-time systems, WebSockets, optimistic concurrency control, and PostgreSQL/Prisma",
       "🚀 Passionate about clean architecture, SOLID principles, and continuous learning"
     ]
-  },
-  "projects": [
-    {
-      "name": "Real-Time Microservices Pub/Sub Hub",
-      "emoji": "⚡",
-      "description": "Distributed real-time message broker interface built with Node.js WebSockets and Redis Pub/Sub, engineered to scale server instances horizontally under high load.",
-      "stack": [
-        "TypeScript",
-        "Node.js",
-        "Redis",
-        "Docker",
-        "WebSockets"
-      ],
-      "repo": "https://github.com/anurag150304/realtime-pubsub-hub",
-      "liveDemo": "https://pubsub-hub.vercel.app",
-      "stars": 24,
-      "status": "Open Source",
-      "pinned": true,
-      "highlights": "Demonstrates pub/sub scaling, connection pooling, and optimistic state synchronization."
-    },
-    {
-      "name": "Enterprise Marketing & Sales CRM",
-      "emoji": "💼",
-      "description": "Automated sales pipeline tracking & customer relationship manager featuring real-time data sync, cross-department reporting workflows, and analytics dashboard.",
-      "stack": [
-        "TypeScript",
-        "Next.js",
-        "Node.js",
-        "PostgreSQL",
-        "Redux"
-      ],
-      "repo": "https://github.com/anurag150304/enterprise-crm-suite",
-      "liveDemo": "https://crm-suite-demo.vercel.app",
-      "stars": 15,
-      "status": "Active",
-      "pinned": true,
-      "highlights": "Automated cross-department operations, reducing manual reporting effort by 60%."
-    },
-    {
-      "name": "Inventory Stock Management System",
-      "emoji": "📦",
-      "description": "Production-grade multi-branch inventory tracking system with WebSockets real-time updates, quantity reconciliation, multi-branch transfers, optimistic concurrency versioning, and transaction audit trails.",
-      "stack": [
-        "TypeScript",
-        "React.js",
-        "WebSockets",
-        "PostgreSQL",
-        "Google Apps Script"
-      ],
-      "repo": "https://github.com/anurag150304/inventory-stock-system",
-      "liveDemo": "https://inventory-system-demo.vercel.app",
-      "stars": 12,
-      "status": "Production Ready",
-      "pinned": true,
-      "highlights": "Reduced cutting stock reconciliation errors by 90% and optimized real-time stock computation performance."
-    },
-    {
-      "name": "Enterprise HRMS Platform",
-      "emoji": "👥",
-      "description": "Full-stack internal HR management system for employee onboarding, leave management, payroll reporting, and performance tracking across enterprise teams.",
-      "stack": [
-        "TypeScript",
-        "React.js",
-        "PostgreSQL",
-        "Express.js",
-        "Prisma"
-      ],
-      "repo": "https://github.com/anurag150304/enterprise-hrms",
-      "liveDemo": "https://hrms-demo.vercel.app",
-      "stars": 8,
-      "status": "Active",
-      "pinned": true,
-      "highlights": "Serving 100+ active internal users across multiple teams."
-    }
-  ],
-  "social": {
-    "github": "https://github.com/anurag150304",
-    "linkedin": "https://linkedin.com/in/anurag-mishra-283428164",
-    "email": "anurag246805@example.com",
-    "portfolio": "https://anurag-mishra.vercel.app",
-    "twitter": "https://x.com/itz_anurag_06"
   },
   "skills": {
     "sectionTitle": "Things I Code With",
@@ -349,208 +306,13 @@
       }
     ]
   },
-  "learning": {
-    "title": "Currently Learning & Building",
-    "items": [
-      {
-        "topic": "Machine Learning & Deep Learning",
-        "status": "Currently Learning",
-        "progress": "In Progress",
-        "details": "Building strong foundations in Machine Learning, Deep Learning, optimization techniques, and practical model development with Python."
-      },
-      {
-        "topic": "Generative AI, RAG & Agentic AI",
-        "status": "Actively Exploring",
-        "progress": "In Progress",
-        "details": "Developing AI-powered applications using LLMs, Retrieval-Augmented Generation (RAG), context engineering, prompt engineering, and autonomous AI agents."
-      },
-      {
-        "topic": "Distributed Systems & Scalable Backend Architecture",
-        "status": "Continuously Improving",
-        "progress": "Ongoing",
-        "details": "Deepening expertise in event-driven systems, caching, asynchronous communication, real-time architectures, and designing scalable backend services."
-      },
-      {
-        "topic": "Cloud Native, DevOps & Infrastructure",
-        "status": "Next Focus",
-        "progress": "Planned",
-        "details": "Learning Kubernetes, container orchestration, cloud infrastructure, CI/CD pipelines, observability, and production-grade deployments."
-      },
-      {
-        "topic": "System Design & Software Architecture",
-        "status": "Ongoing",
-        "progress": "Continuous",
-        "details": "Strengthening knowledge of high-level design, low-level design, design patterns, Clean Architecture, SOLID principles, and scalable software engineering practices."
-      }
-    ]
+  "social": {
+    "github": "https://github.com/anurag150304",
+    "linkedin": "https://linkedin.com/in/anurag-mishra-283428164",
+    "email": "anurag246805@example.com",
+    "portfolio": "https://anurag-mishra.vercel.app",
+    "twitter": "https://x.com/itz_anurag_06"
   },
-  "experience": [
-    {
-      "company": "Candid Optronix Pvt Ltd",
-      "role": "Full-Stack Developer",
-      "period": "JAN 2025 - FEB 2026",
-      "location": "India",
-      "type": "Full-time",
-      "summary": "Engineered enterprise-grade platforms and high-throughput real-time inventory systems.",
-      "highlights": [
-        "Built and owned 3 internal enterprise platforms (HRMS, Marketing CRM, Sales CRM) using TypeScript, React.js, Google Apps Script, and PostgreSQL, supporting 100+ active internal users across multiple teams.",
-        "Designed end-to-end, real-time data workflows that automated cross-department operations, reducing manual reporting effort by 60% and improving data consistency across systems.",
-        "Architected and built a production-grade Inventory Stock Management system using TypeScript, React.js, WebSockets, Google Apps Script, and PostgreSQL, enabling real-time inventory tracking, multi-branch transfers, quantity reconciliation, and full transaction traceability.",
-        "Solved high-impact system challenges including concurrency control, optimistic versioning, inventory hierarchies, and cutting stock reconciliation errors by 90% and improving stock computation performance."
-      ],
-      "metrics": [
-        {
-          "label": "Active Internal Users",
-          "value": "100+"
-        },
-        {
-          "label": "Reporting Effort Saved",
-          "value": "60%"
-        },
-        {
-          "label": "Stock Reconciliation Error Reduction",
-          "value": "90%"
-        }
-      ],
-      "techStack": [
-        "TypeScript",
-        "React.js",
-        "WebSockets",
-        "PostgreSQL",
-        "Google Apps Script",
-        "Node.js"
-      ]
-    }
-  ],
-  "funfacts": {
-    "quotes": [
-      {
-        "quote": "First, solve the problem. Then, write the code.",
-        "author": "John Johnson"
-      },
-      {
-        "quote": "Simplicity is prerequisite for reliability.",
-        "author": "Edsger W. Dijkstra"
-      },
-      {
-        "quote": "Make it work, make it right, make it fast.",
-        "author": "Kent Beck"
-      },
-      {
-        "quote": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
-        "author": "Martin Fowler"
-      }
-    ],
-    "trivia": [
-      "☕ Fueled by black coffee and low-latency system design discussions.",
-      "💡 Concurrency control & optimistic locking are my favorite engineering challenges.",
-      "🐧 Running Ubuntu Linux on dev environment."
-    ],
-    "currentBook": "Designing Data-Intensive Applications by Martin Kleppmann"
-  },
-  "github": {
-    "username": "anurag150304",
-    "name": "ANURAG",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/112794726?v=4",
-    "followers": 1,
-    "following": 2,
-    "publicRepos": 30,
-    "totalStars": 0,
-    "totalForks": 0,
-    "bio": "Aspiring SWE | Proficient in Full-Stack Development | Exploring AI ML | Fast Learner",
-    "location": "Delhi",
-    "recentRepos": [
-      {
-        "name": "CanvasDraw",
-        "description": "No description provided.",
-        "url": "https://github.com/anurag150304/CanvasDraw",
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0
-      },
-      {
-        "name": "ORVEX_a_coding-agent-harness-orchestrator",
-        "description": "No description provided.",
-        "url": "https://github.com/anurag150304/ORVEX_a_coding-agent-harness-orchestrator",
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0
-      },
-      {
-        "name": "Mini_GPT-2",
-        "description": "No description provided.",
-        "url": "https://github.com/anurag150304/Mini_GPT-2",
-        "language": "Jupyter Notebook",
-        "stars": 0,
-        "forks": 0
-      },
-      {
-        "name": "VIT-GPT_Image_Caption_Classification",
-        "description": "No description provided.",
-        "url": "https://github.com/anurag150304/VIT-GPT_Image_Caption_Classification",
-        "language": "Python",
-        "stars": 0,
-        "forks": 0
-      }
-    ]
-  },
-  "activity": [
-    "🔨 Pushed to [anurag150304/CanvasDraw](https://github.com/anurag150304/CanvasDraw): *\"Updated codebase\"*",
-    "🔨 Pushed to [anurag150304/CanvasDraw](https://github.com/anurag150304/CanvasDraw): *\"Updated codebase\"*",
-    "🔨 Pushed to [anurag150304/Mini_GPT-2](https://github.com/anurag150304/Mini_GPT-2): *\"Updated codebase\"*",
-    "🔨 Pushed to [anurag150304/Mini_GPT-2](https://github.com/anurag150304/Mini_GPT-2): *\"Updated codebase\"*",
-    "🔨 Pushed to [anurag150304/Mini_GPT-2](https://github.com/anurag150304/Mini_GPT-2): *\"Updated codebase\"*"
-  ],
-  "blog": [
-    {
-      "title": "Building Real-Time Inventory Tracking Systems with WebSockets & PostgreSQL",
-      "link": "https://github.com/anurag150304",
-      "pubDate": "Feb 2026",
-      "snippet": "How optimistic versioning and WebSockets solved concurrency control and reduced stock reconciliation errors by 90%."
-    },
-    {
-      "title": "Scaling Next.js & Node.js Applications with Redis Pub/Sub",
-      "link": "https://github.com/anurag150304",
-      "pubDate": "Jan 2026",
-      "snippet": "A practical guide to scaling WebSocket servers horizontally across microservice containers."
-    },
-    {
-      "title": "Clean Architecture in TypeScript & Prisma ORM",
-      "link": "https://github.com/anurag150304",
-      "pubDate": "Dec 2025",
-      "snippet": "Structuring full-stack enterprise applications for maintainability and 60% faster reporting workflows."
-    }
-  ],
-  "quote": {
-    "quote": "First, solve the problem. Then, write the code.",
-    "author": "John Johnson"
-  },
-  "coding": {
-    "totalHours": "38 hrs 45 mins (This Week)",
-    "dailyAverage": "5 hrs 30 mins / day",
-    "topLanguages": [
-      {
-        "name": "TypeScript",
-        "percent": 45,
-        "text": "17 hrs 25 mins"
-      },
-      {
-        "name": "JavaScript / React",
-        "percent": 30,
-        "text": "11 hrs 35 mins"
-      },
-      {
-        "name": "PostgreSQL / SQL",
-        "percent": 15,
-        "text": "5 hrs 45 mins"
-      },
-      {
-        "name": "Docker / DevOps",
-        "percent": 10,
-        "text": "3 hrs 50 mins"
-      }
-    ]
-  },
-  "lastUpdated": "Wed, 23 Dec 2026 04:43:17 GMT",
+  "lastUpdated": "Wed, 23 Dec 2026 16:54:50 GMT",
   "generatedYear": 2026
 }

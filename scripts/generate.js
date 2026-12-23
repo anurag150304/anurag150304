@@ -8,12 +8,6 @@ Mustache.escape = (text) => text;
 
 
 import { mergeData } from './merge.js';
-import { fetchGitHubStats } from './github.js';
-import { processProjects } from './projects.js';
-import { fetchLatestActivity } from './activity.js';
-import { fetchLatestBlogPosts } from './blog.js';
-import { getRandomQuote } from './quote.js';
-import { fetchCodingStats } from './coding.js';
 import { ensureDirExists } from './utils.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -33,29 +27,9 @@ async function main() {
 
   console.log(`📡 Fetching live metadata for user @${username}...`);
 
-  // 2. Fetch dynamic metadata in parallel
-  const [githubStats, activityEvents, blogPosts, codingStats] = await Promise.all([
-    fetchGitHubStats(username),
-    fetchLatestActivity(username),
-    fetchLatestBlogPosts(process.env.BLOG_RSS_URL || ''),
-    fetchCodingStats()
-  ]);
-
-  // 3. Process projects
-  const processedProjects = processProjects(mergedStaticData.projects);
-
-  // 4. Select developer quote
-  const quoteObj = getRandomQuote(mergedStaticData.funfacts?.quotes);
-
   // 5. Assemble unified profile data context
   const fullProfileData = {
     ...mergedStaticData,
-    github: githubStats,
-    projects: processedProjects,
-    activity: activityEvents,
-    blog: blogPosts,
-    quote: quoteObj,
-    coding: codingStats,
     lastUpdated: new Date().toUTCString(),
     generatedYear: new Date().getFullYear()
   };
