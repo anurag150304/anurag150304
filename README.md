@@ -33,13 +33,6 @@ Full-Stack Engineer specializing in Next.js, MERN with TypeScript, passionate ab
 
 ---
 
-## 🛣️ Learning Roadmap (2026)
-
-| Topic / Focus Area | Progress | Status | Details |
-| :--- | :---: | :---: | :--- |
-
----
-
 ## 🛠️ Things I Code With
 
 ### 💻 Languages
@@ -155,7 +148,7 @@ I am always open to discussing full-stack opportunities, scalable system design,
 
 <br/>
 
-`Last updated: Wed, 23 Dec 2026 16:56:06 GMT`
+`Last updated: Wed, 23 Dec 2026 17:02:04 GMT`
 
 <br/>
 
