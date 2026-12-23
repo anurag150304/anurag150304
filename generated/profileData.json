@@ -461,6 +461,14 @@
     "location": "Delhi",
     "recentRepos": [
       {
+        "name": "CanvasDraw",
+        "description": "No description provided.",
+        "url": "https://github.com/anurag150304/CanvasDraw",
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0
+      },
+      {
         "name": "ORVEX_a_coding-agent-harness-orchestrator",
         "description": "No description provided.",
         "url": "https://github.com/anurag150304/ORVEX_a_coding-agent-harness-orchestrator",
@@ -483,20 +491,12 @@
         "language": "Python",
         "stars": 0,
         "forks": 0
-      },
-      {
-        "name": "anurag150304",
-        "description": "No description provided.",
-        "url": "https://github.com/anurag150304/anurag150304",
-        "language": "JavaScript",
-        "stars": 0,
-        "forks": 0
       }
     ]
   },
   "activity": [
-    "🔨 Pushed to [anurag150304/Mini_GPT-2](https://github.com/anurag150304/Mini_GPT-2): *\"Updated codebase\"*",
-    "🔨 Pushed to [anurag150304/Mini_GPT-2](https://github.com/anurag150304/Mini_GPT-2): *\"Updated codebase\"*",
+    "🔨 Pushed to [anurag150304/CanvasDraw](https://github.com/anurag150304/CanvasDraw): *\"Updated codebase\"*",
+    "🔨 Pushed to [anurag150304/CanvasDraw](https://github.com/anurag150304/CanvasDraw): *\"Updated codebase\"*",
     "🔨 Pushed to [anurag150304/Mini_GPT-2](https://github.com/anurag150304/Mini_GPT-2): *\"Updated codebase\"*",
     "🔨 Pushed to [anurag150304/Mini_GPT-2](https://github.com/anurag150304/Mini_GPT-2): *\"Updated codebase\"*",
     "🔨 Pushed to [anurag150304/Mini_GPT-2](https://github.com/anurag150304/Mini_GPT-2): *\"Updated codebase\"*"
@@ -551,6 +551,6 @@
       }
     ]
   },
-  "lastUpdated": "Tue, 22 Dec 2026 05:28:54 GMT",
+  "lastUpdated": "Wed, 23 Dec 2026 04:43:17 GMT",
   "generatedYear": 2026
 }
